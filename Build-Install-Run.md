@@ -14,20 +14,21 @@ Node: If you have problems to build:
 
 ##Install & running
 
-Normal the oracle java 1.7 runtime environment is already installt on raspberry PI.
+Normal the oracle java 1.7 runtime environment is already installed on Raspberry PI.
     
-1. Install the rxtx (apt-get)
-2. Config /dev/ttyAMA0 (see: https://cae2100.wordpress.com/2012/12/23/raspberry-pi-and-the-serial-port/)
-3. Install your optolink hardware 
-4. copy: optolink-runtime.zip from the target folder to Rasberry and extract it.
+1. Install the rxtx (apt-get).
+2. Config /dev/ttyAMA0 (see: https://cae2100.wordpress.com/2012/12/23/raspberry-pi-and-the-serial-port/).
+3. Install your optolink hardware.
+4. Copy: optolink-runtime.zip from the target folder to Rasberry and extract it.
 5. Edit conf/optolink.xml for your heading system.
-6. start it: ```./start_debug.sh ```  
+6. Start it: ```./start.sh ``` (the application goes into background) ; stop it: ```./stop.sh```.
+   
+Node: If you like a console output (debug) or de tail output (trace)use the ```./start_debug.sh ``` or ```./start_trace.sh```. To stop the application use ```ctrl-c```.
 
 Node: for permanent installing read the INSTALL_AUTOSTART.txt in the ./optolink folder.
 
-
 ##Test it
-Run a terminal programm (like PuTTY), connect to raspberry by using port 31113 and raw protocol.
+Run a terminal programm (like PuTTY), connect to Raspberry by using port 31113 and raw protocol.
 
 Suported command:
     
