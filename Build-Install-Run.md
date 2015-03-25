@@ -1,13 +1,13 @@
 ##Build
-Make your own copy of [optolink repositorie](https://github.com/steand/optolink)
-  
-The application is develop in Eclipse (Luna) with maven support.
+Make your own copy of [optolink repositorie](https://github.com/steand/optolink)   
+The application is develop in Eclipse (Luna) with maven support.   
 Requierd Lib's: rxtx, slf4j, logback (see pom.xml file)
   
 You can build runtime by (right mouse click on project foulder) Run->Run As->Maven install.
 Files for runtime are found in ./traget
   
 Node: If you have problems to build:
+   
 1. clear Project
 2. Maven clean
 3. check `Project -> Properties -> Java Compiler`:  Compiler compliance level must be 1.7
@@ -31,6 +31,6 @@ Run a terminal programm (like PuTTY), connect to raspberry by using port 31113 a
 
 Suported command:
     
-* list -> list all (thing) definition in optolink.xml
-* get <Thing.id> -> get Data for thing from heating system.
-* set <ThingId>:<ChannelId> <value>  -> set data in the heating system (The syntax of Value is not checked)
+* `list` list all (thing) definition in optolink.xml
+* `get <Thing.id>` get Data for thing from heating system.
+* `set <ThingId>:<ChannelId> <value>` set data in the heating system (The syntax of Value is not checked)
