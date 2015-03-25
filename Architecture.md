@@ -1,5 +1,3 @@
-# Architecture
-
 ![Architecture](http://bilder.myandres.de/wiki/Architekture1.jpg)
 
 ## Socket Handler
