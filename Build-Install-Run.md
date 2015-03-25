@@ -23,7 +23,7 @@ Normal the oracle java 1.7 runtime environment is already installed on Raspberry
 5. Edit conf/optolink.xml for your heading system.
 6. Start it: ```./start.sh ``` (the application goes into background) ; stop it: ```./stop.sh```.
    
-Node: If you like a console output (debug) or de tail output (trace)use the ```./start_debug.sh ``` or ```./start_trace.sh```. To stop the application use ```ctrl-c```.
+Node: If you like a console output (debug) use ```./start_debug.sh ``` or for more output (trace) use ```./start_trace.sh```. To stop the application use ```ctrl-c```.
 
 Node: for permanent installing read the INSTALL_AUTOSTART.txt in the ./optolink folder.
 
