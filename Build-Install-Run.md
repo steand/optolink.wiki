@@ -34,4 +34,5 @@ Suported command:
     
 * `list` list all (thing) definition in optolink.xml
 * `get <Thing.id>` get Data for thing from heating system.
+* `get <Thing.id> Channel.id[,Channel.id,...]` get Data for channel(s) of a thing from heating system.
 * `set <ThingId>:<ChannelId> <value>` set data in the heating system (The syntax of Value is not checked)
