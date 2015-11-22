@@ -1,4 +1,4 @@
-![Architecture](http://bilder.myandres.de/wiki/Architekture1.jpg)
+![Architecture](http://bilder.myandres.de/Architekture.jpg)
 
 ## Socket Handler
 Handles the connection to client. It handles all requests from the client and format all anwsers. 
