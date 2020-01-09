@@ -1,9 +1,9 @@
 ## Welcome to the optolink wiki!
 
 ### What is optolink?
-Optolink is a small adapter used as a bridge between the Viessmann [optolink](http://openv.wikispaces.com/) interface and [openhab2](https://github.com/openhab/openhab2).
+Optolink is a small adapter used as a bridge between the Viessmann [optolink](https://github.com/openv/openv/wiki) interface and [openhab2](https://github.com/openhab/openhab2).
 
-The solution is not a competing solution to [ vcontrold](http://openv.wikispaces.com/Linux+Software).
+The solution is not a competing solution to [vcontrold](https://github.com/openv/openv/wiki/Linux-Software).
 The reason was, it was more easy to develop a new adapter for the integration into [openHAB2](https://github.com/openhab/openhab2) as writing a code for adapt vcontrold in a openHAB binding directly. 
 
 This wiki will give you a overview about the solution and how you can use it.
